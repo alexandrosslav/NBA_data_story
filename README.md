@@ -1,5 +1,5 @@
 # NBA Data Story
 
-[View the original PDF](Data_Story.pdf)
+[View the original PDF](data_Story.pdf)
 
-![NBA Data Story](Data_Story.png)
+![NBA Data Story](data_Story.png)
